@@ -7,6 +7,14 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 repository-code: "https://github.com/rpinho/mh370-piloted-maneuver-escape-2026"
+doi: "10.5281/zenodo.25168367"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25168367"
+    description: "Version 1.0.0 Zenodo archive"
+  - type: doi
+    value: "10.5281/zenodo.25168366"
+    description: "Concept DOI for all versions"
 version: "1.0.0"
 license: CC-BY-4.0
 date-released: "2026-12-13"

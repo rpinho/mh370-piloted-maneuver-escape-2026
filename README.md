@@ -1,10 +1,13 @@
 # MH370 Piloted Maneuver & Post-Arc-7 Controlled Glide Escape Analysis (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25168367.svg)](https://doi.org/10.5281/zenodo.25168367)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**  
 > Do NOT post anything to X, Instagram, TikTok, or any other social media, and do NOT contact any search operator, government agency, or family member.
 
 **Author:** Ricardo Pinho (ORCID: [0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))  
 **License:** [CC-BY-4.0](LICENSE)  
+**Zenodo DOI:** [10.5281/zenodo.25168367](https://doi.org/10.5281/zenodo.25168367) (Concept DOI: [10.5281/zenodo.25168366](https://doi.org/10.5281/zenodo.25168366))  
 **Audit Status:** Independent Blind `CLEAN_ROOM` Referee R2 **`VERDICT: ACCEPT`** (audited commit `bc67b51`; pre-unblinding freeze `2b53fcd`; see [REFEREE_R1.md](REFEREE_R1.md) and [REFEREE_R2.md](REFEREE_R2.md))
 
 ---
@@ -83,6 +86,14 @@ PYTHONPATH=. python src/search_runner.py
 PYTHONPATH=. python src/grief_stress.py
 PYTHONPATH=. python src/plot_escape_map.py
 ```
+
+---
+
+## Citation
+
+If you use this code, data provenance, or analysis, please cite:
+
+> Pinho, R. (2026). *MH370 Piloted Maneuver & Post-Arc-7 Controlled Glide Escape Analysis (2026)* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25168367
 
 ---
 
