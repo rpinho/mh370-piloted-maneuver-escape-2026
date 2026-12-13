@@ -1,0 +1,29 @@
+{
+  "runtime_sec": 676.15,
+  "cross_engine_check": {
+    "n_paths": 15,
+    "median_pos_diff_km": 16.16,
+    "max_pos_diff_km": 21.24
+  },
+  "negative_control_ghost": {
+    "n_opt_trials": 60,
+    "median_delta_chi2": 0.538,
+    "p95_delta_chi2": 4.155,
+    "max_delta_chi2": 7.538,
+    "fpr_at_delta14": 0.0
+  },
+  "positive_control_late_turn": {
+    "n_trials": 40,
+    "median_endpoint_err_km": 76.43,
+    "p75_endpoint_err_km": 134.94,
+    "recovery_rate_under_30km": 0.1,
+    "median_delta_chi2_vs_ghost": 1777.63,
+    "detection_rate_at_delta14": 1.0
+  },
+  "scrambled_nulls": {
+    "n_trials": 2000,
+    "min_chi2_red": 3887.83,
+    "median_chi2_red": 16058.74,
+    "false_pass_rate_le_2": 0.0
+  }
+}

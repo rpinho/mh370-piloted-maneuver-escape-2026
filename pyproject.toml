@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mh370-piloted-maneuver-escape-2026"
+version = "1.0.0"
+description = "Pre-registered 800,000-trajectory 4D NCEP-wind analysis of MH370 piloted maneuvers, holding patterns, and post-Arc-7 controlled glide escape zones"
+readme = "README.md"
+license = { text = "CC-BY-4.0" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Ricardo Pinho" }
+]
+dependencies = [
+  "numpy>=1.26.0",
+  "scipy>=1.11.0",
+  "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
